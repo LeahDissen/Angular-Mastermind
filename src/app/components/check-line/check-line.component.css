@@ -1,0 +1,30 @@
+.row_b {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    height: 68vh;
+    width: 17vw;
+    position: relative;
+    margin-bottom: 5vh;
+   
+  }
+  .lineCheck {
+    display: flex;
+    margin: 10px 0;
+    width: 17vw;
+    height: 7vh;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .newPointCheck {
+    margin: 5px;
+    width: 1.3vw;
+    height:1.3vw;
+    border-radius: 50%;
+    background-color: #7c7c7c;
+    box-shadow: inset 0px 2px 3px rgba(0, 0, 0, 0.5);
+    transition: background-color 0.3s ease-in-out;
+      
+  }

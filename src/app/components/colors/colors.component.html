@@ -1,0 +1,5 @@
+<div class="buttonColor">
+@for (c of srvColor.getAll(); track $index){
+    <span  [style]="{'background-color':c}"  (click)="sendColorToGame($index)"></span>
+  }
+</div>

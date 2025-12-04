@@ -1,0 +1,27 @@
+<!-- <p>gift works!</p> -->
+<table>
+    <thead>
+        <tr>
+            <th>id</th>
+            <th>name</th>
+            <th>donor</th>
+            <th>price</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for( g of listGift; track $index){
+            <tr [class.bg-grey]="$index % 2 == 0">
+                <td>{{g.id}}</td>
+                <!-- <td><input type="text" [(ngModel)]="k.name" /></td> -->
+                <td>{{g.name}}</td>
+                <td>{{g.donor}}</td>
+                <td>{{g.price}}</td>
+                <td><button (click)="update($index)">update</button></td>
+                <td><button (click)="delete($index)">delete</button></td>
+            </tr>
+        }
+    </tbody>
+    
+</table>
+<button (click)="add()">add gift</button>
+<app-add-gift [indexForAdd]="indexForAdd"></app-add-gift>

@@ -1,0 +1,14 @@
+.buttonColor{
+    display: flex;
+    flex-direction: column;
+    height: 68vh;
+    position: relative;
+    margin-bottom: 5vh;
+}
+span{
+    margin: 5px;
+    width: 5vw;
+    height: 5vw;
+    border-radius: 50%;
+    transition: background-color 0.3s ease-in-out;
+}

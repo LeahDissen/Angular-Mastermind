@@ -1,0 +1,10 @@
+<div class="row_b">
+@for( circle of srvColor.getAllRsult(); track $index){
+    <div class="lineCheck">
+    @for( c of circle; track $index){
+        <span class="newPointCheck" [style]="{'background-color':c}" ></span>   
+    }
+</div>   
+}
+</div>
+

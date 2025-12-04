@@ -1,0 +1,9 @@
+<div class="row_a">
+@for( circle of srvColor.getAllMat(); track $index){
+    <div class="line">
+    @for( c of circle; track $index){
+        <span class="newPoint" [style]="{'background-color':c}" ></span>   
+    }
+</div>
+}
+</div>

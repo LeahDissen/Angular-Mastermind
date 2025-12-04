@@ -1,0 +1,28 @@
+
+<header>Bulls and Cows</header>
+
+@if(indexForFinish==-1)
+{
+    <div class="container">
+<app-colors (indexColor)="sendToChiled($event)"></app-colors>  
+<app-game [indexColor]="indexForSending" (lineNumber)="sentToCheckLine($event)" [flag]="flag"></app-game>
+<app-check-line [indexLine]="indexForChecking" (indexForFinish)="finish($event)"></app-check-line>
+</div>
+}
+@if(indexForFinish!=-1){<div class="finish">
+@for (c of srvColor.randomColors; track $index){
+    
+<span [style]="{'background-color':c}" ></span>
+
+}</div>@if(indexForFinish==8){
+<h1>oops game over</h1>
+}
+@else{
+<h1>You did it an {{indexForFinish+1}} steps!!</h1>
+}
+}
+
+<footer>
+   <div class="footer"> © Leah D. & Efrat B.</div>
+    <button class="again" (click)="again()">play again</button>
+</footer>
